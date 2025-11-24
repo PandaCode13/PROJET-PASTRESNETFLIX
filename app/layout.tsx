@@ -9,7 +9,7 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  subsets: ["latin-ext"], // ✔ Modifié pour éviter le warning
 });
 
 export const metadata: Metadata = {
